@@ -3907,7 +3907,7 @@ const UI = {
   tagline: { kk: 'Фишингке қарсы оқу симуляторы', ru: 'Симулятор защиты от фишинга', en: 'Anti-phishing training simulator' },
   pressStart: { kk: 'Бастау', ru: 'Начать', en: 'Start' },
   loading: { kk: 'Жүйе жүктелуде…', ru: 'Загрузка системы…', en: 'Loading system…' },
-  splashFoot: { kk: 'Курстық жұмыс · 2026', ru: 'Курсовая работа · 2026', en: 'Course project · 2026' },
+  splashFoot: { kk: 'Курстық жұмыс · 2027', ru: 'Курсовая работа · 2027', en: 'Course project · 2027' },
   nav_home: { kk: 'Басты бет', ru: 'Главная', en: 'Home' },
   nav_learn: { kk: 'Оқу', ru: 'Обучение', en: 'Learn' },
   nav_games: { kk: 'Ойындар', ru: 'Игры', en: 'Games' },
@@ -4095,11 +4095,11 @@ const LESSONS = [
   {
     id: 'what', icon: 'hook',
     title: { kk: 'Фишинг деген не?', ru: 'Что такое фишинг?', en: 'What is phishing?' },
-    short: { kk: 'Алаяқтар сенің деректеріңді қалай «аулайды»', ru: 'Как мошенники «выуживают» твои данные', en: 'How scammers “fish” for your data' },
+    short: { kk: 'Алаяқтар деректеріңді қалай алдап алады', ru: 'Как мошенники обманом получают твои данные', en: 'How scammers trick you out of your data' },
     body: {
-      kk: ['Фишинг (ағылш. fishing — балық аулау) — алаяқтар өздерін банк, мекеме, дос немесе танымал компания ретінде көрсетіп, адамнан құпия ақпаратты алдап алатын әлеуметтік инженерия әдісі. Олардың «қармағы» — хат, SMS, қоңырау, жалған сайт немесе QR-код.', 'Алаяқтың мақсаты — құпиясөз, карта деректері, SMS-код, жеке куәлік деректері немесе тікелей ақша. Фишинг техникалық бұзудан гөрі адамның сенімін, қорқынышын және асығыстығын пайдаланады. Сондықтан ең мықты қорғаныс — білім мен сақтық.'],
-      ru: ['Фишинг (от англ. fishing — рыбалка) — метод социальной инженерии, при котором мошенники выдают себя за банк, организацию, друга или известную компанию и выманивают у человека секретную информацию. Их «удочка» — письмо, SMS, звонок, поддельный сайт или QR-код.', 'Цель мошенника — пароли, данные карты, SMS-коды, паспортные данные или просто деньги. Фишинг использует не технический взлом, а доверие, страх и спешку человека. Поэтому лучшая защита — знания и внимательность.'],
-      en: ['Phishing (from “fishing”) is a social engineering technique in which scammers pretend to be a bank, an organisation, a friend or a well-known company to trick people into revealing secret information. Their “bait” is an email, a text, a call, a fake website or a QR code.', 'The scammer wants passwords, card details, one-time codes, ID data or simply money. Phishing exploits human trust, fear and haste rather than technical hacking. That is why the best defence is knowledge and attentiveness.'],
+      kk: ['Фишинг — алаяқтар өздерін банк, мекеме, дос немесе танымал компания ретінде көрсетіп, адамнан құпия ақпаратты алдап алатын әлеуметтік инженерия әдісі. Олар хат, SMS, қоңырау, жалған сайт немесе QR-код арқылы алдайды.', 'Алаяқтың мақсаты — құпиясөз, карта деректері, SMS-код, жеке куәлік деректері немесе тікелей ақша. Фишинг техникалық бұзудан гөрі адамның сенімін, қорқынышын және асығыстығын пайдаланады. Сондықтан ең мықты қорғаныс — білім мен сақтық.'],
+      ru: ['Фишинг — метод социальной инженерии, при котором мошенники выдают себя за банк, организацию, друга или известную компанию и выманивают у человека секретную информацию. Они обманывают через письма, SMS, звонки, поддельные сайты и QR-коды.', 'Цель мошенника — пароли, данные карты, SMS-коды, паспортные данные или просто деньги. Фишинг использует не технический взлом, а доверие, страх и спешку человека. Поэтому лучшая защита — знания и внимательность.'],
+      en: ['Phishing is a social engineering technique in which scammers pretend to be a bank, an organisation, a friend or a well-known company to trick people into revealing secret information. They use emails, texts, calls, fake websites and QR codes.', 'The scammer wants passwords, card details, one-time codes, ID data or simply money. Phishing exploits human trust, fear and haste rather than technical hacking. That is why the best defence is knowledge and attentiveness.'],
     },
     signs: {
       kk: ['Шұғыл әрекет талап етеді: «24 сағат ішінде», «қазір»', 'Қорқытады немесе тым тиімді сыйлық уәде етеді', 'Құпиясөз, код, CVV немесе PIN сұрайды', 'Жіберуші мен сілтеме ресми мекенжайға сәйкес келмейді'],
@@ -4459,7 +4459,7 @@ const SCENARIOS = [
 
     { id: 'b8', type: 'qr', phish: true, dmg: 20, sticker: true,
       ctx: { kk: 'Банкомат экранының жанында QR-коды бар жарқын стикер тұр.', ru: 'Рядом с экраном банкомата — яркий стикер с QR-кодом.', en: 'Next to the ATM screen there is a bright sticker with a QR code.' },
-      title: F({ kk: 'ЖАҢА АКЦИЯ! 30% КЭШБЭК', ru: 'НОВАЯ АКЦИЯ! КЭШБЭК 30%', en: 'NEW OFFER! 30% CASHBACK' }, { kk: 'Тым тиімді ұсыныс — жем', ru: 'Слишком выгодное предложение — приманка', en: 'Too good to be true — bait' }),
+      title: F({ kk: 'ЖАҢА АКЦИЯ! 30% КЭШБЭК', ru: 'НОВАЯ АКЦИЯ! КЭШБЭК 30%', en: 'NEW OFFER! 30% CASHBACK' }, { kk: 'Тым тиімді ұсыныс — алдау белгісі', ru: 'Слишком выгодное предложение — приманка', en: 'Too good to be true — bait' }),
       text: [{ kk: 'Qazyna Bank клиенттеріне: кодты сканерлеп, ', ru: 'Клиентам Qazyna Bank: отсканируйте код, ', en: 'For Qazyna Bank customers: scan the code, ' }, F({ kk: 'жеке кабинетке кіріңіз', ru: 'войдите в личный кабинет', en: 'sign in to your account' }, { kk: 'Стикер арқылы логин сұрау — тұзақ', ru: 'Вход через наклейку — ловушка', en: 'Signing in via a sticker is a trap' }), { kk: ' және кэшбэкті бүгін-ақ алыңыз!', ru: ' и получите кэшбэк уже сегодня!', en: ' and get your cashback today!' }],
       note: F({ kk: 'Стикердің шетінен астындағы басқа QR-код көрініп тұр', ru: 'Из-под края наклейки виден другой QR-код', en: 'Another QR code is visible under the sticker’s edge' }, { kk: 'Стикер түпнұсқаның үстіне жапсырылған — квишинг белгісі', ru: 'Наклейка поверх оригинала — признак квишинга', en: 'Pasted over the original — a quishing sign' }),
       url: F('https://qazyna-cashback.top/get', { kk: 'Оғаш .top домені, банктің ресми сайты емес', ru: 'Странный домен .top, не официальный сайт банка', en: 'Odd .top domain, not the bank’s official site' }),
@@ -4535,7 +4535,7 @@ const SCENARIOS = [
       label: { kk: 'Белгісіз нөмір', ru: 'Неизвестный номер', en: 'Unknown number' },
       lines: [
         { parts: [{ kk: 'Сәлеметсіз бе, {name}? Колледж бухгалтериясынан Сәуле апай хабарласып тұрмын.', ru: 'Здравствуйте, {name}? Это Сауле из бухгалтерии колледжа.', en: 'Hello, {name}? This is Saule from the college accounting office.' }] },
-        { parts: [{ kk: 'Сізге ', ru: 'Вам начислен ', en: 'You’re due a ' }, F({ kk: 'грант бойынша 50 000 теңге қайтарым', ru: 'возврат 50 000 тенге по гранту', en: 'grant refund of 50,000 tenge' }, { kk: 'Күтпеген ақша — алдаудың жемі', ru: 'Неожиданные деньги — приманка', en: 'Unexpected money is the bait' }), { kk: ' есептелді, бүгін аударуымыз керек.', ru: ', сегодня нужно перевести.', en: ', we need to transfer it today.' }] },
+        { parts: [{ kk: 'Сізге ', ru: 'Вам начислен ', en: 'You’re due a ' }, F({ kk: 'грант бойынша 50 000 теңге қайтарым', ru: 'возврат 50 000 тенге по гранту', en: 'grant refund of 50,000 tenge' }, { kk: 'Күтпеген ақша — алдау белгісі', ru: 'Неожиданные деньги — приманка', en: 'Unexpected money is the bait' }), { kk: ' есептелді, бүгін аударуымыз керек.', ru: ', сегодня нужно перевести.', en: ', we need to transfer it today.' }] },
         { me: true, parts: [{ kk: 'Жақсы, не істеу керек?', ru: 'Хорошо, что нужно сделать?', en: 'OK, what do I need to do?' }] },
         { parts: [{ kk: 'Картаңыздың толық нөмірін, ', ru: 'Продиктуйте полный номер карты, ', en: 'Read me your full card number, ' }, F({ kk: 'мерзімін және артындағы үш санды айтыңыз.', ru: 'срок действия и три цифры на обороте.', en: 'the expiry date and the three digits on the back.' }, { kk: 'Ақша аудару үшін CVV керек емес — оны сұрау ұрлық', ru: 'Для зачисления CVV не нужен — его просят только воры', en: 'No CVV is needed to receive money — only thieves ask' })] },
         { parts: [F({ kk: 'Тек тезірек, бүгін соңғы күн.', ru: 'Только побыстрее, сегодня последний день.', en: 'Quickly please, today is the last day.' }, { kk: 'Асықтыру', ru: 'Спешка', en: 'Rushing you' })] },
@@ -4793,7 +4793,7 @@ SCENARIOS.push({
 
     { id: 'f6', type: 'email', phish: true, dmg: 25,
       from: { name: { kk: 'Адвокат Д. Миллер', ru: 'Адвокат Д. Миллер', en: 'Lawyer D. Miller' }, addr: F('d.miller.lawfirm@gmail.com', { kk: 'Адвокаттық кеңсе тегін gmail поштасынан жазбайды', ru: 'Адвокатская контора не пишет с бесплатного gmail', en: 'A law firm doesn’t write from free gmail' }) },
-      subject: F({ kk: 'Сізге 1 200 000 $ мұра қалды', ru: 'Вам оставлено наследство 1 200 000 $', en: 'You have inherited $1,200,000' }, { kk: 'Тым жақсы жаңалық — жем', ru: 'Слишком хорошая новость — приманка', en: 'Too good to be true — bait' }),
+      subject: F({ kk: 'Сізге 1 200 000 $ мұра қалды', ru: 'Вам оставлено наследство 1 200 000 $', en: 'You have inherited $1,200,000' }, { kk: 'Тым жақсы жаңалық — алдау белгісі', ru: 'Слишком хорошая новость — приманка', en: 'Too good to be true — bait' }),
       when: '07:15',
       body: [
         [F({ kk: 'Құрметті ханым,', ru: 'Уважаемая госпожа,', en: 'Dear Madam,' }, { kk: 'Атыңыз жоқ — жаппай таратылған хат', ru: 'Без имени — массовая рассылка', en: 'No name — a mass mailing' })],
@@ -5078,7 +5078,7 @@ const PIC = (() => {
     mixed: () => wrap(C.mixed, g(200, 108, 1.35, O.shield()) + at('mail', 82, 62, .8, -10) + at('call', 66, 142, 1.05) + at('qr', 322, 62, .9, 8) + g(330, 150, .62, O.phone(g(0, -10, .8, O.warn)), 10) + at('hook', 142, 66, .5) + at('hook', 282, 66, .5)),
     arcade: () => wrap(C.green, g(112, 104, 1.05, O.browser(true)) + g(288, 104, 1.05, O.browser(false)) + at('ok', 170, 156, 1.1) + at('no', 346, 156, 1.1) + at('lens', 200, 78, .85)),
     /* ---- lessons ---- */
-    what: () => wrap('sunset', who('scam', 84, 98, 1.02) + `<path d="M112 150C150 146 160 90 170 30" stroke="#8a5a2b" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M170 30C200 18 238 20 252 40" stroke="#8a5a2b" stroke-width="5" fill="none"/>` + g(252, 100, .7, O.hook(86)) + at('key', 236, 128, .8, -8) + g(330, 118, 1, O.phone(g(0, -26, .8, O.lock) + g(0, 26, .5, O.code)))),
+    what: () => wrap('sunset', who('scam', 84, 98, 1.02) + g(222, 108, 1.12, O.phone(g(0, -20, .8, O.warn) + g(0, 24, .5, O.code) + g(0, 44, .8, O.lines(1, 44)))) + at('mail', 316, 62, .72, 8) + at('card', 322, 138, .8, -10)),
     email: () => wrap(C.college, g(146, 118, 1.45, O.mail()) + at('warn', 206, 68, 1.15) + at('hook', 122, 92, .62) + who('scam', 318, 102, 1)),
     sms: () => wrap('city', who('man', 78, 100, 1, { mood: 'worry' }) + g(200, 112, 1.1, O.phone(`<rect x="-30" y="-44" width="58" height="50" rx="9" fill="#e4eef3"/>` + g(-2, -32, .8, O.lines(2, 46)) + `<path d="M-22-4h40" stroke="${RED}" stroke-width="5" stroke-linecap="round"/>` + g(0, 34, .8, O.warn))) + at('hook', 300, 76, .8) + at('card', 278, 100, .8, -14) + at('cash', 326, 156, .9, 8)),
     vishing: () => wrap(C.red, who('granny', 78, 100, 1, { mood: 'worry', arm: 'phone' }) + earPhone(78, 100, 1, P.granny.top, G) + bub(204, 74, 104, 62, 1, g(0, 0, .8, O.code)) + who('scam', 328, 100, 1, { headset: RED })),
@@ -5173,7 +5173,7 @@ const SENIOR = {
   /* narration of the senior video: [picture, big caption, text] */
   video: [
     ['senior', { kk: 'Алаяқтардан қалай қорғануға болады', ru: 'Как защититься от мошенников', en: 'How to stay safe from scammers' }, { kk: 'Сәлеметсіз бе! Бұл бейнеде алаяқтардан қалай қорғануға болатынын қарапайым тілмен айтып беремін. Асықпай көріңіз.', ru: 'Здравствуйте! В этом видео я простыми словами расскажу, как защититься от мошенников. Смотрите спокойно, не торопитесь.', en: 'Hello! In this video I will explain in simple words how to protect yourself from scammers. Take your time.' }],
-    ['what', { kk: 'Фишинг деген не?', ru: 'Что такое фишинг?', en: 'What is phishing?' }, { kk: 'Фишинг — алдау. Балықшы балықты жеммен аулайды. Алаяқ та солай: ол өтірік айтып, сіздің ақшаңызды аулайды.', ru: 'Фишинг — это обман. Рыбак ловит рыбу на приманку. Мошенник делает то же самое: он говорит неправду и ловит ваши деньги.', en: 'Phishing is a trick. A fisherman catches fish with bait. A scammer does the same: he tells lies to catch your money.' }],
+    ['what', { kk: 'Фишинг деген не?', ru: 'Что такое фишинг?', en: 'What is phishing?' }, { kk: 'Фишинг — алдау. Алаяқ өтірік айтып, сіздің ақшаңызды алғысы келеді.', ru: 'Фишинг — это обман. Мошенник говорит неправду, чтобы забрать ваши деньги.', en: 'Phishing is a trick. A scammer lies to take your money.' }],
     ['c_bank', { kk: '«Банктен» қоңырау', ru: 'Звонок «из банка»', en: 'A call “from the bank”' }, { kk: 'Сізге қоңырау шалып, банктен екенін айтады. Картаңыздан ақша ұрлап жатыр деп қорқытады. Сосын кодты сұрайды. Есіңізде болсын: банк ешқашан кодты сұрамайды.', ru: 'Вам звонят и говорят, что они из банка. Пугают, что с карты крадут деньги. А потом просят назвать код. Запомните: банк никогда не спрашивает код.', en: 'Someone calls and says they are from the bank. They scare you that money is being stolen. Then they ask for a code. Remember: a bank never asks for the code.' }],
     ['family', { kk: '«Балаңыз апатқа түсті»', ru: '«Ваш сын попал в аварию»', en: '“Your son had an accident”' }, { kk: 'Кейде балаңыздың дауысымен қоңырау шалып, ақша сұрайды. Компьютер кез келген дауысты көшіре алады. Тұтқаны қойып, балаңызға өзіңіз хабарласыңыз.', ru: 'Иногда звонят голосом вашего сына и просят денег. Компьютер умеет подделать любой голос. Положите трубку и сами позвоните сыну.', en: 'Sometimes they call with your son’s voice and ask for money. A computer can copy any voice. Hang up and call your son yourself.' }],
     ['s_rule1', { kk: '1. Тұтқаны қойыңыз', ru: '1. Положите трубку', en: '1. Hang up' }, { kk: 'Бірінші ереже. Ақша немесе код сұраса, тұтқаны қойыңыз. Бұл дөрекілік емес.', ru: 'Правило первое. Просят деньги или код — положите трубку. Это не грубость.', en: 'Rule one. If they ask for money or a code, hang up. It is not rude.' }],
@@ -5189,7 +5189,7 @@ const SCEN_VIDEO = { bank: 'vishing', college: 'spear', social: 'social', family
 Object.assign(UI, {
   nav_videos: { kk: 'Бейне', ru: 'Видео', en: 'Video' },
   main_t: { kk: 'Алаяқтардан қорған!', ru: 'Как не попасться мошенникам', en: 'How not to get scammed' },
-  vids_sub: { kk: 'Фишинг туралы ең маңыздысы 42 секундта. Тілді жоғарыдан ауыстыруға болады.', ru: 'Самое важное о фишинге за 42 секунды. Язык переключается вверху.', en: 'The essentials of phishing in 42 seconds. Switch the language at the top.' },
+  vids_sub: { kk: 'Фишинг деген не және одан қалай қорғану керек: бір минутқа жетпейтін түсіндірме. Тілді жоғарыдан ауыстыруға болады.', ru: 'Что такое фишинг и как от него защититься: меньше минуты. Язык переключается вверху.', en: 'What phishing is and how to protect yourself, in under a minute. Switch the language at the top.' },
   nav_senior: { kk: 'Үлкендерге', ru: 'Для старших', en: 'For seniors' },
   th_t: { kk: 'Көрініс', ru: 'Оформление', en: 'Appearance' }, th_d: { kk: 'Жарық немесе қараңғы тақырып', ru: 'Светлая или тёмная тема', en: 'Light or dark theme' }, th_light: { kk: 'Жарық', ru: 'Светлая', en: 'Light' }, th_dark: { kk: 'Қараңғы', ru: 'Тёмная', en: 'Dark' },
   nav_admin: { kk: 'Дерекқор', ru: 'База данных', en: 'Database' },
